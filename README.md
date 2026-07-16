@@ -10,8 +10,8 @@ I build agentic AI systems and full-stack, data-driven applications, from multi-
 ## Featured Projects
 
 - **[NanoRange v2](https://github.com/MJRaei/NanoRange-v2)**: Agentic AI workflow for automated image analysis, built with Google ADK + Gemini
-- **[NanoRange v1](https://github.com/MJRaei/NanORange)**: Multi-agent AI platform coordinating specialized agents for automated analysis and visualization. 🏆 2× award winner
-- **[CrystaLenz](https://github.com/MJRaei/CrystaLenz)**: End-to-end agentic AI workflow with a RAG backend and a modern web UI. 🏆 Award winner
+- **[NanoRange v1](https://github.com/MJRaei/NanORange)**: Multi-agent AI platform coordinating specialized agents for automated analysis and visualization. 2× award winner
+- **[CrystaLenz](https://github.com/MJRaei/CrystaLenz)**: End-to-end agentic AI workflow with a RAG backend and a modern web UI. Award winner
 
 ## 💻 Tech Stack
 
