@@ -1,17 +1,18 @@
 ### AI Engineer | Agentic Systems & LLM Applications
 
-I build agentic AI systems and full-stack, data-driven applications, from multi-agent LLM workflows to production desktop and web software.
-
-- Currently developing full-stack software, from REST APIs and cloud services to interactive data-viz dashboards
-- 4 prizes across 2 hackathons for agentic AI applications
-- Comfortable across the stack: Python, TypeScript, C#, and modern AI/ML tooling
+I design and build agentic AI systems: tool orchestration, state across a run, human-in-the-loop guardrails, and evaluating systems whose output changes every run.
+- Currently split between multi-agent systems and full-stack engineering: REST APIs, cloud services, CI/CD, and data-viz dashboards
+- 3 prizes across 2 hackathons for agentic AI applications
+- Came to LLMs from production ML, forecasting, anomaly detection, and uncertainty quantification
+- Comfortable across the stack: Python, TypeScript, C#, and the agentic tooling around LangGraph, LangChain, Google ADK, FAISS, and FastAPI
 - Photography & video editing on the side
 
 ## Featured Projects
 
-- **[NanoRange v2](https://github.com/MJRaei/NanoRange-v2)**: Agentic AI workflow for automated image analysis, built with Google ADK + Gemini
-- **[NanoRange v1](https://github.com/MJRaei/NanORange)**: Multi-agent AI platform coordinating specialized agents for automated analysis and visualization. 2× award winner
-- **[CrystaLenz](https://github.com/MJRaei/CrystaLenz)**: End-to-end agentic AI workflow with a RAG backend and a modern web UI. Award winner
+- **DataBridge**: Multi-agent platform that auto-generates and maintains skill files for raw datasets, verifying every claim against the live database and refining them over use with web-search cross-checks. Agents grounded in these skills ran at 34% lower cost and 29% lower latency
+- **[NanoRange v2](https://github.com/MJRaei/NanoRange-v2)**: Multi-agent system with streaming UI and standardized tool calling, built with Google ADK + Gemini
+- **[NanoRange v1](https://github.com/MJRaei/NanORange)**: Human-in-the-loop agent built around review checkpoints for automated analysis and visualization. 2× award winner
+- **[CrystaLenz](https://github.com/MJRaei/CrystaLenz)**: Retrieval-grounded agent backend with a FAISS RAG layer and a modern web UI. Award winner
 
 ## 💻 Tech Stack
 
