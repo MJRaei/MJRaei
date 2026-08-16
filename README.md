@@ -1,4 +1,4 @@
-### Software Developer
+### AI Engineer | Agentic Systems & LLM Applications
 
 I build agentic AI systems and full-stack, data-driven applications, from multi-agent LLM workflows to production desktop and web software.
 
