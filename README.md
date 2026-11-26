@@ -2,13 +2,14 @@
 
 I design and build agentic AI systems: tool orchestration, state across a run, human-in-the-loop guardrails, and evaluating systems whose output changes every run.
 - Currently split between multi-agent systems and full-stack engineering: REST APIs, cloud services, CI/CD, and data-viz dashboards
-- 3 prizes across 2 hackathons for agentic AI applications
+- 4 prizes across 3 hackathons for agentic AI applications
 - Came to LLMs from production ML, forecasting, anomaly detection, and uncertainty quantification
 - Comfortable across the stack: Python, TypeScript, C#, and the agentic tooling around LangGraph, LangChain, Google ADK, FAISS, and FastAPI
 - Photography & video editing on the side
 
 ## Featured Projects
 
+- **[SciPatch](https://github.com/MJRaei/SciPatch)**: Coding-agent pipeline that turns research repos into verified tools, each with an isolated environment and golden tests, served to any AI app through one MCP server with per-run provenance. 50 tools so far. Award winner
 - **DataBridge**: Multi-agent platform that auto-generates and maintains skill files for raw datasets, verifying every claim against the live database and refining them over use with web-search cross-checks. Agents grounded in these skills ran at 34% lower cost and 29% lower latency
 - **[NanoRange v2](https://github.com/MJRaei/NanoRange-v2)**: Multi-agent system with streaming UI and standardized tool calling, built with Google ADK + Gemini
 - **[NanoRange v1](https://github.com/MJRaei/NanORange)**: Human-in-the-loop agent built around review checkpoints for automated analysis and visualization. 2× award winner
